@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101110" />
+    <meta name="description" content="A little escape. A lot of feeling. Step into Dopamine Land, an interactive world of impossible shapes, electric colors, and good vibrations." />
+    <title>Dopamine Land — A playground for your senses</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="experience" id="experience">
+      <div class="ambient-light" aria-hidden="true"></div>
+      <div id="world" role="region" tabindex="0" aria-label="Interactive abstract 3D world. Drag to rotate. Click or press Space to make a ripple."></div>
+      <div class="grain" aria-hidden="true"></div>
+      <header class="header">
+        <a href="#" class="wordmark" aria-label="Dopamine Land home">
+          <svg class="brand-icon" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M21 2v38M2 21h38M7.6 7.6l26.8 26.8M7.6 34.4 34.4 7.6" stroke="currentColor" stroke-width="7"/><circle cx="21" cy="21" r="7" fill="#111210"/></svg>
+          <span>dopamine<span class="brand-line">land<span class="brand-dot">®</span></span></span>
+        </a>
+        <nav class="navigation" aria-label="Main navigation">
+          <a href="#" class="nav-link active" id="playground-link"><span></span>THE PLAYGROUND</a>
+          <button class="nav-link" id="about-button">THE FEELING <span class="diagonal-arrow">↗</span></button>
+        </nav>
+        <button class="sound-button" id="sound-button" aria-pressed="false" aria-label="Turn sound on">
+          <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span id="sound-label">SOUND OFF</span><span class="sound-dot"></span>
+        </button>
+      </header>
+
+      <main class="hero" id="main">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="tiny-star">✳</span> A PLAYGROUND FOR YOUR SENSES</div>
+          <h1><span>DOPAMINE</span><span class="land-line">LAND<span class="title-star" aria-hidden="true">✳</span><span class="title-period">.</span></span></h1>
+          <p class="hero-description">A little escape. A lot of feeling.<br />Leave the ordinary at the door.</p>
+          <div class="hero-actions">
+            <button class="enter-button" id="enter-button"><span>TAKE ME IN</span><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12h15M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            <button class="shuffle-button" id="shuffle-button"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m16 3 5 4-5 4M3 7h4c4 0 6 10 10 10h4M16 13l5 4-5 4M3 17h4c1.5 0 2.7-1.4 4-3.3M14 9c1-1.2 2-2 3-2h3" stroke="currentColor" stroke-width="1.5"/></svg><span>Surprise me</span></button>
+          </div>
+          <div class="hero-note"><span class="note-line"></span> NO DESTINATION. JUST A GOOD TIME.</div>
+        </div>
+        <div class="scene-caption" aria-hidden="true"><span class="caption-cross">+</span><div><span id="scene-caption-number">WORLD 001</span><strong id="scene-caption-title">ACID BLOOM</strong></div></div>
+        <div class="orbit-label" aria-hidden="true"><span class="orbit-dot"></span> GOOD VIBRATIONS ONLY</div>
+        <div class="round-stamp" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circle-path" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><text><textPath href="#circle-path">100% FEEL GOOD • 0% REAL WORLD • </textPath></text></svg><span>☺</span></div>
+        <div class="world-hint"><span class="drag-icon">↔</span><span>DRAG TO EXPLORE <span class="hint-divider">/</span> CLICK TO FEEL</span></div>
+      </main>
+
+      <div class="immersive-heading" aria-hidden="true"><span>YOU’RE RIGHT WHERE YOU NEED TO BE.</span><h2 id="immersive-title">Acid bloom.</h2></div>
+      <button class="back-button" id="back-button" hidden>↙ BACK TO EARTH <span>ESC</span></button>
+      <div class="pulse-hint" aria-hidden="true">DRAG TO ORBIT <span>·</span> CLICK TO RIPPLE <span>·</span> SPACE TO BURST</div>
+
+      <section class="control-deck" aria-label="Choose your experience">
+        <div class="deck-heading"><span class="status-dot"></span> PICK YOUR FREQUENCY <span class="deck-count">01 — 03</span></div>
+        <div class="deck-content">
+          <div class="world-tabs" role="tablist" aria-label="World">
+            <button class="world-tab selected" role="tab" id="tab-0" aria-selected="true" aria-controls="world" data-world="0"><span class="world-number">01</span><span class="world-symbol bloom-symbol" aria-hidden="true">✳</span><span class="world-tab-copy"><strong>Acid bloom</strong><small>STRANGE. GLOWING. ALIVE.</small></span><span class="tab-arrow">↗</span></button>
+            <button class="world-tab" role="tab" id="tab-1" aria-selected="false" aria-controls="world" tabindex="-1" data-world="1"><span class="world-number">02</span><span class="world-symbol liquid-symbol" aria-hidden="true">〰</span><span class="world-tab-copy"><strong>Liquid candy</strong><small>SOFT EDGES. SWEET ESCAPE.</small></span><span class="tab-arrow">↗</span></button>
+            <button class="world-tab" role="tab" id="tab-2" aria-selected="false" aria-controls="world" tabindex="-1" data-world="2"><span class="world-number">03</span><span class="world-symbol cosmic-symbol" aria-hidden="true">✧</span><span class="world-tab-copy"><strong>Cosmic drift</strong><small>A LITTLE OUT OF THIS WORLD.</small></span><span class="tab-arrow">↗</span></button>
+          </div>
+          <div class="intensity-control"><div><label for="intensity">THE INTENSITY</label><output id="intensity-value" for="intensity">A LITTLE EXTRA</output></div><div class="range-row"><span aria-hidden="true">◡</span><input type="range" id="intensity" min="0" max="100" value="55" aria-label="Motion intensity" /><span aria-hidden="true">✷</span></div></div>
+        </div>
+      </section>
+      <footer class="footer"><span>MADE FOR THE FEELING.</span><span class="footer-middle">A SMALL CORNER OF THE INTERNET. A BIG EXHALE.</span><button id="motion-button" aria-pressed="false"><span class="motion-indicator">Ⅱ</span><span id="motion-label">PAUSE MOTION</span></button></footer>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div id="loading" class="loading"><span class="loading-flower">✳</span><span>GOOD THINGS ARE TAKING SHAPE</span></div>
+      <div id="fallback" class="fallback" hidden><span>✳</span><p>This little universe needs WebGL.<br />Try a browser with hardware acceleration enabled.</p></div>
+    </div>
+    <dialog id="about-dialog" aria-labelledby="about-title">
+      <button class="dialog-close" id="close-about" aria-label="Close about">×</button>
+      <span class="dialog-eyebrow">WELCOME TO YOUR PLAY BREAK</span><span class="dialog-flower" aria-hidden="true">✳</span>
+      <h2 id="about-title">Less thinking.<br /><em>More feeling.</em></h2>
+      <p>The internet can be a lot. This is a little place to get lost in something good. No scores, no finish line. Just impossible shapes, lovely noises, and a moment that’s yours.</p>
+      <div class="how-to"><div><span>01</span><p><strong>Find your frequency.</strong> Pick a world that feels like you.</p></div><div><span>02</span><p><strong>Follow your curiosity.</strong> Drag, click, turn it up. See what happens.</p></div><div><span>03</span><p><strong>Let the world wait.</strong> Sound on. Shoulders down. Stay a while.</p></div></div>
+      <div class="dialog-shortcuts"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> WORLDS <span>·</span> <kbd>M</kbd> SOUND <span>·</span> <kbd>SPACE</kbd> JOY</div>
+      <button class="enter-button" id="about-play"><span>LET’S PLAY</span><span>↗</span></button>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
