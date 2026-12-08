@@ -35,11 +35,11 @@ Open the preview URL with `/dopamine-land-gpt6-astra-xtrahigh/` appended. Ordina
 
 ## Play
 
-- Choose Acid Bloom, Liquid Candy, or Cosmic Drift. Each has a distinct scene and generative musical scale.
+- Choose Acid Bloom, Liquid Candy, or Cosmic Drift. Each world has a different scene and a distinct sound effect when you interact.
 - Drag the scene to orbit; click to create particles and expanding ripples.
 - “Take me in” removes the hero copy and centers the world.
 - “Surprise me” chooses another world, intensity, and angle.
-- The intensity slider adjusts motion and the musical density.
+- The intensity slider adjusts motion and the length of burst sounds.
 - Sound is off by default and begins only after a user gesture.
 - Keyboard: `1` / `2` / `3` for worlds, `M` for sound, `Space` for a burst when the page has focus, `Escape` to leave immersive mode. Tabs support arrow, Home, and End keys.
 - Motion respects `prefers-reduced-motion` and can be paused at any time.

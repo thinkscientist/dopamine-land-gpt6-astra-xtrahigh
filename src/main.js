@@ -5,12 +5,12 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
-import { Soundscape } from './audio.js';
+import { SoundEffects } from './audio.js';
 
 const $ = (selector) => document.querySelector(selector);
 const container = $('#experience');
 const mount = $('#world');
-const audio = new Soundscape();
+const audio = new SoundEffects();
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 let paused = reducedMotion.matches;
 let activeWorld = 0;
@@ -309,7 +309,7 @@ function animate(time) {
 
 function burstAt(position = worlds[activeWorld]?.position) {
   if (!hasWebGL || !position) return;
-  audio.chime();
+  audio.puff(true);
   if (paused) { toast('A little spark of joy.'); return; }
   pulse = 1;
   if (bursts.length > 4) return;
@@ -376,7 +376,7 @@ function setImmersive(value) {
   spinTarget = 0; tiltTarget = 0;
   if (value) { mount.focus({ preventScroll: true }); toast('No rush. You’re on your own time now.'); }
   else $('#enter-button').focus({ preventScroll: true });
-  audio.chime();
+  audio.puff();
 }
 
 async function toggleSound() {
