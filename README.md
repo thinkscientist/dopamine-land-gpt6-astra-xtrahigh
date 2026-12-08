@@ -18,6 +18,21 @@ npm run preview
 
 Vite outputs the static site into `dist/`. The Sites project identity is in `.openai/hosting.json`.
 
+## GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` builds and deploys the site on pushes to `main`, or when run manually from the Actions tab. In the repository's **Settings → Pages**, choose **GitHub Actions** as the publishing source.
+
+The Pages build uses `/dopamine-land-gpt6-astra-xtrahigh/` as its Vite base path. The site is served at https://thinkscientist.github.io/dopamine-land-gpt6-astra-xtrahigh/. If the repository is renamed or a custom domain is added, update the build's `--base` argument accordingly.
+
+To verify that build locally:
+
+```sh
+npm run build -- --base=/dopamine-land-gpt6-astra-xtrahigh/
+npm run preview -- --base=/dopamine-land-gpt6-astra-xtrahigh/
+```
+
+Open the preview URL with `/dopamine-land-gpt6-astra-xtrahigh/` appended. Ordinary `npm run build` still builds for the domain root used by Sites.
+
 ## Play
 
 - Choose Acid Bloom, Liquid Candy, or Cosmic Drift. Each has a distinct scene and generative musical scale.
